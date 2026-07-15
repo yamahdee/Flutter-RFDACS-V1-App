@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "709894116685",
+    "firebase_url": "https://remote-fire-alarm-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "remote-fire-alarm",
+    "storage_bucket": "remote-fire-alarm.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709894116685:android:2f51cdcf7a222b95d85304",
+        "android_client_info": {
+          "package_name": "com.example.remotefirealarm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0WDfeRJtC5-RnBEd8m9zZD24MEuyt2V0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

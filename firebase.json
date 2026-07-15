@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "remote-fire-alarm",
+          "appId": "1:709894116685:android:2f51cdcf7a222b95d85304",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "remote-fire-alarm",
+          "configurations": {
+            "android": "1:709894116685:android:2f51cdcf7a222b95d85304",
+            "ios": "1:709894116685:ios:f104a92f2daef261d85304",
+            "web": "1:709894116685:web:41a994f1ce9c1c66d85304"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log"
+      ],
+      "predeploy": [
+//        "npm --prefix \"$RESOURCE_DIR\" run lint",
+//        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ]
+}
